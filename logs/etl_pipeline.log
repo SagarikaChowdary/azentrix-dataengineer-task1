@@ -1,0 +1,9 @@
+2026-06-04 13:39:01,242 - INFO - SUCCESS | Rows Loaded=65
+2026-06-04 13:39:12,936 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-04 13:39:13,563 - INFO - SUCCESS | Rows Loaded=65
+2026-06-04 13:39:13,565 - INFO - Added job "run_pipeline" to job store "default"
+2026-06-04 13:39:13,565 - INFO - Scheduler started
+2026-06-04 13:40:47,619 - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-04 13:40:48,216 - INFO - SUCCESS | Rows Loaded=65
+2026-06-04 13:40:48,219 - INFO - Added job "run_pipeline" to job store "default"
+2026-06-04 13:40:48,219 - INFO - Scheduler started
